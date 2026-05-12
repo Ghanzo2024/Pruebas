@@ -1,0 +1,7 @@
+yfinance
+pandas
+numpy
+feedparser
+textblob
+openpyxl
+python-dateutil
